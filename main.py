@@ -12,7 +12,8 @@ clock = pygame.time.Clock()
 pygame.display.set_caption("Conway's Game of Life")
 
 cells = [{'x': 36, 'y': 35}, {'x': 36, 'y': 34}, {'x': 37, 'y': 33}, {'x': 37, 'y': 34}, {'x': 35, 'y': 33}]
-cameraPos = (0, 0)
+cameraPos = (-80, -80)
+# Numbers are offset because I resized the game window.
 
 if os.path.exists("data.json"):
     with open("data.json", "r") as read_file:
